@@ -1,0 +1,46 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session7
+{
+    class Account
+    {
+        private string title = "";
+        private double balance = 0;
+
+        public Account(string title, double balance)
+        {
+            this.title = title;
+            this.balance = balance;
+        }
+
+        public string getTitle() { return title; }
+        public void setTitle(string title) { 
+            this.title = title; 
+        }
+
+        public double getBalance() { return balance; }
+        public void setBalance(double balance) { 
+            this.balance = balance; 
+        }
+    }
+
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Account account1 = new Account("Uzair", 75000);
+          
+            Console.WriteLine(account1.getTitle());
+            Console.WriteLine(account1.getBalance());
+
+            account1.setBalance(85000);
+            Console.WriteLine(account1.getBalance());
+
+            Console.ReadLine();
+        }
+    }
+}

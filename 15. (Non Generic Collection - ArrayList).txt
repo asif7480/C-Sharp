@@ -1,0 +1,44 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session13
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            ArrayList arr = new ArrayList();
+            Console.WriteLine($"Capacity of arraylist is: {arr.Capacity}");
+
+            arr.Add("Abc");
+            arr.Add("Xyz");
+            arr.Add(25);
+            arr.Add("Ghi");
+            arr.Add(true);
+
+            arr.Insert(2, "Asif");
+
+            arr.RemoveAt(4);
+
+            //arr.Remove(arr[2]);
+            //Console.WriteLine($"Value of arr is: {arr[0]}");
+            //Console.WriteLine($"Value of arr is: {arr[1]}");
+            //Console.WriteLine($"Value of arr is: {arr[2]}");
+            //Console.WriteLine($"Value of arr is: {arr[3]}");
+            //Console.WriteLine($"Value of arr is: {arr[4]}");
+
+            foreach (var item in arr)
+            {
+                Console.WriteLine(item);
+            }
+
+            Console.WriteLine($"Capacity of arraylist is: {arr.Capacity}");
+
+            Console.ReadLine();
+        }
+    }
+}

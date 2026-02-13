@@ -1,0 +1,163 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session5
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            //int sum = 0;
+            //for (int i=1; i<=10; i++)
+            //{
+            //    sum+= i;
+            //}
+
+            //Console.WriteLine(sum);
+
+            // task 1
+            //Console.Write("Enter value to find factorial: ");
+            //int input = int.Parse(Console.ReadLine());
+
+            //int fact = 1;
+            //for (int i=input; i>=1; i--)
+            //{
+            //    fact = fact * i;
+            //}
+
+            //Console.WriteLine(fact);
+
+            // while loop
+
+            // ex 1
+            //int i = 1;
+
+            //while (i <= 10)
+            //{
+            //    Console.WriteLine(i);
+            //    i++;
+            //}
+
+            // ex 2
+
+            //Console.Write($"Do you want to play game. If yes press y and if no press anything.");
+            //char choice = Convert.ToChar(Console.ReadLine());
+
+            //while (choice == 'Y' || choice == 'y')
+            //{
+            //    Console.WriteLine("Game is running.");
+            //    Console.Write("Do you want to continue press y: ");
+            //    choice = Convert.ToChar(Console.ReadLine());
+            //    if (choice == 'Y' || choice == 'y')
+            //    {
+            //        Console.WriteLine("Restarting again");
+            //    }
+            //    else
+            //    {
+            //        Console.WriteLine("Hope you have enjoyed game.");
+            //    }
+            //}
+
+
+            // do while
+            // ex 1
+
+            //int i = 100;
+            //do
+            //{
+            //    Console.WriteLine(i);
+            //    i++;
+            //} while (i<=10);
+
+            // ex 2
+
+
+            //char choice;
+            //Console.WriteLine("Game is starting.");
+            //do
+            //{
+            //    Console.WriteLine("Game is running.");
+            //    Console.Write("Do you want to continue press y: ");
+            //    choice = Convert.ToChar(Console.ReadLine());
+            //    if (choice == 'Y' || choice == 'y')
+            //    {
+            //        Console.WriteLine("Restarting again");
+            //    }
+            //    else
+            //    {
+            //        Console.WriteLine("Hope you have enjoyed game.");
+            //    }
+            //} while (choice == 'Y' || choice == 'y');
+
+
+            // arrays
+
+            // ex 1 
+            //int[] values = new int[3];
+
+            //values[0] = 5;
+            //values[1] = 15;
+            //values[2] = 25;
+
+            //Console.WriteLine(values[0]);
+            //Console.WriteLine(values[1]);
+            //Console.WriteLine(values[2]);
+
+            // ex 2
+            //string[] friends = new string[4];
+
+            //Console.WriteLine("Enter friend names to insert into array");
+
+            //friends[0] = Console.ReadLine();
+            //friends[1] = Console.ReadLine();
+            //friends[2] = Console.ReadLine();
+            //friends[3] = Console.ReadLine();
+
+            //Console.WriteLine(friends[0]);
+            //Console.WriteLine(friends[1]);
+            //Console.WriteLine(friends[2]);
+            //Console.WriteLine(friends[3]);
+
+
+            // ex 3
+            //double[] marks = new double[5] { 85,75,65,95.5,72 };
+
+            //Console.WriteLine("Array iteration using for loop");            
+            //for (int i=0; i<marks.Length; i++)
+            //{
+            //    Console.WriteLine(marks[i]);
+            //}
+
+            //Console.WriteLine("Array iteration using foreach loop");
+            //foreach (int i in marks)
+            //{
+            //    Console.WriteLine(i);
+            //}
+
+            // ex 4
+            int[] values = new int[3];
+
+            for (int i = 0; i < values.Length; i++)
+            {
+                Console.Write($"Enter value of {i} index: ");
+                values[i] = Convert.ToInt32(Console.ReadLine());
+            }
+
+            //for (int i = 0; i < values.Length; i++)
+            //{
+            //    Console.WriteLine(values[i]);
+            //}
+
+            foreach (var i in values)
+            {
+                Console.WriteLine(i);
+            }
+
+
+            Console.ReadLine();
+        }
+    }
+}

@@ -1,0 +1,47 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session9
+{
+    // Polymorphism
+    // Types of polymorphism
+    // 1. Compile Time(Static Polymorphism) -------> Method Overloading
+    internal class Program
+    {
+        class Person
+        {
+            string username = "";
+            string email = "";
+            int age = 0;
+
+            public Person(string username, string email)
+            {
+                this.username = username;
+                this.email = email;
+            }
+            public Person(string username, string email, int age)
+            {
+                this.username = username;
+                this.email = email;
+                this.age = age;
+            }
+
+            public string getUsername() { return  username; }
+            public string getEmail() { return  email; }
+            public int getAge() { return  age; }
+
+        }
+        static void Main(string[] args)
+        {
+            Person p1 = new Person("Aslam", "aslam@gmail.com", 85);
+            Person p2 = new Person("Xyz", "xyz@gmail.com");
+
+            Console.WriteLine(p1.getUsername());
+
+            Console.ReadLine();
+        }
+    }
+}

@@ -1,0 +1,35 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session11
+{
+    class Person
+    {
+       public string Username { get; set; }
+       public string Email { get; set; }
+
+        public Person(string username, string email)
+        {
+            Username = username;
+            Email = email;
+        }
+    }
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Person p1 = new Person("abc", "abc@gmail.com");
+
+            Console.WriteLine(p1.Username);
+            Console.WriteLine(p1.Email);
+
+            p1.Email = "abc123@gmail.com";
+            Console.WriteLine(p1.Email);
+
+            Console.ReadLine();
+        }
+    }
+}

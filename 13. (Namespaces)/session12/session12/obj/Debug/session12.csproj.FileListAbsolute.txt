@@ -1,0 +1,7 @@
+C:\Users\Teacher\Documents\06b2+06b1\session12\session12\bin\Debug\session12.exe.config
+C:\Users\Teacher\Documents\06b2+06b1\session12\session12\bin\Debug\session12.exe
+C:\Users\Teacher\Documents\06b2+06b1\session12\session12\bin\Debug\session12.pdb
+C:\Users\Teacher\Documents\06b2+06b1\session12\session12\obj\Debug\session12.csproj.AssemblyReference.cache
+C:\Users\Teacher\Documents\06b2+06b1\session12\session12\obj\Debug\session12.csproj.CoreCompileInputs.cache
+C:\Users\Teacher\Documents\06b2+06b1\session12\session12\obj\Debug\session12.exe
+C:\Users\Teacher\Documents\06b2+06b1\session12\session12\obj\Debug\session12.pdb

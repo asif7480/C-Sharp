@@ -1,0 +1,48 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session13
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Hashtable infos = new Hashtable();
+
+            infos["id"] = 1001;
+            infos["username"] = "Asif";
+            infos["city"] = "Karachi";
+            infos["pin"] = 4321;
+
+            infos.Add("email", "asif@gmail.com");
+
+            //Console.WriteLine(infos["id"]);
+            //Console.WriteLine(infos["username"]);
+            //Console.WriteLine(infos["email"]);
+            //Console.WriteLine(infos["city"]);
+            //Console.WriteLine(infos["pin"]);
+
+            foreach (var keys in infos.Keys)
+            {
+                Console.WriteLine(keys);
+            }
+
+            foreach (var value in infos.Values)
+            {
+                Console.WriteLine(value);
+            }
+
+            foreach (DictionaryEntry info in infos)
+            {
+                Console.WriteLine($"Key: {info.Key} ---- Value: {info.Value}");
+            }
+
+
+            Console.ReadLine();
+        }
+    }
+}

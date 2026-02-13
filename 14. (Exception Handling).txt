@@ -1,0 +1,35 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session13
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+
+            try
+            {
+                Console.Write("Enter n1: ");
+                int n1 = Convert.ToInt32(Console.ReadLine());
+                Console.Write("Enter n2: ");
+                int n2 = Convert.ToInt32(Console.ReadLine());
+                Console.WriteLine(n1 / n2);
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Exception called: {ex}");
+            }
+            finally
+            {
+                Console.WriteLine("All process done.");
+            }
+
+
+            Console.ReadLine();
+        }
+    }
+}

@@ -1,0 +1,138 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session4
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            // Sequentail Constructs
+            //Console.WriteLine("Line 1");
+            //Console.WriteLine("Line 2");
+            //Console.WriteLine("Line 3");
+            //Console.WriteLine("Line 4");
+
+            // Selection / Conditional Constructs
+            // if, if else, if elseif else, switch case
+
+            // ex1
+            //bool canDrive = true;
+            //if (canDrive)
+            //{
+            //    Console.WriteLine("Yes he/she can drive");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("No he/she cannot drive");
+            //}
+
+
+            // ex2
+            //Console.Write("Enter your score: ");
+            //double score = Convert.ToDouble(Console.ReadLine());
+
+            //if (score >= 80)
+            //{
+            //    Console.WriteLine("A-one grade");
+            //}
+            //else if (score >= 70)
+            //{
+            //    Console.WriteLine("A grade");
+            //}
+            //else if (score >= 60)
+            //{
+            //    Console.WriteLine("B grade");
+            //}
+            //else if (score >= 50)
+            //{
+            //    Console.WriteLine("C grade");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Fail");
+            //}
+
+            // ex 3
+            // switch case
+            //Console.Write("Enter any number between 1 to 3 to pick a color: ");
+            //int value = int.Parse(Console.ReadLine());
+
+            //switch (value)
+            //{
+            //    case 1:
+            //        Console.WriteLine("1 is for Red color");
+            //        break;
+
+            //    case 2:
+            //        Console.WriteLine("2 is for Purple color");
+            //        break;
+
+            //    case 3:
+            //        Console.WriteLine("3 is for Black color");
+            //        break;
+
+            //    default:
+            //        Console.WriteLine("Invalid selection/input");
+            //        break;
+            //}
+
+
+            // loops
+            // for, while, do while, foreach
+
+            // ex 1
+            //for (int i=1; i <= 10; i++) {
+            //    Console.WriteLine($"Counter: {i} ");
+            //}
+
+            // ex 2
+            //for (int i = 10; i >= 1; i--)
+            //{
+            //    Console.WriteLine($"Counter: {i} ");
+            //}
+
+            // ex 3
+
+            //Console.Write("Enter number to print table: ");
+            //int value = int.Parse(Console.ReadLine());
+
+            //Console.Write("Enter table limit: ");
+            //int limit = int.Parse(Console.ReadLine());
+
+
+            //for (int i=1; i<=limit; i++)
+            //{
+            //    Console.WriteLine($"{value} X {i} = {i*value}");
+            //}
+
+            // ex 4
+
+
+            Console.Write("Enter starting value: ");
+            int startValue = int.Parse(Console.ReadLine());
+
+            Console.Write("Enter ending value: ");
+            int endValue = int.Parse(Console.ReadLine());
+            
+            int sum = 0;
+            for (int i=startValue; i<=endValue; i++) 
+            {
+                //sum = sum + i;
+                sum += i;
+            }
+
+            //Console.WriteLine(sum);
+            Console.WriteLine($"Sum of numbers between {startValue} and {endValue} is: {sum}");
+
+
+
+
+
+            Console.ReadLine();
+        }
+    }
+}

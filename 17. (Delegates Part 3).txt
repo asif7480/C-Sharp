@@ -1,0 +1,48 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session15
+{
+    public delegate void SocialMediaDelegate();
+    internal class Program
+    {
+        public static void login()
+        {
+            Console.WriteLine($"User login successfully.");
+        }
+
+        public static void uploadProfileImg()
+        {
+            Console.WriteLine($"User has uploaded profile image successfully.");
+        }
+
+        public static void shareRandomPost()
+        {
+            Console.WriteLine($"User has shared random post successfully.");
+        }
+
+        public static void logout()
+        {
+            Console.WriteLine($"User has logged out successfully.");
+        }
+
+        static void Main(string[] args)
+        {
+            SocialMediaDelegate instaDelegate = new SocialMediaDelegate(login);
+
+            instaDelegate += uploadProfileImg;
+            instaDelegate += logout;
+
+
+            instaDelegate -= uploadProfileImg;
+
+            instaDelegate();
+            
+
+            Console.ReadLine();
+        }
+    }
+}

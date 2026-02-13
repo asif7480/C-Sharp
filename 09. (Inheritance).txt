@@ -1,0 +1,47 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session7
+{
+    class Vehicle
+    {
+        protected string brand = "";
+        protected string color = "";
+
+        public Vehicle(string brand, string color)
+        {
+            this.brand = brand;
+            this.color = color;
+        }
+
+        public string getBrand() { return this.brand; }
+
+        public string getColor() { return this.color; }
+    }
+
+    class Car : Vehicle
+    {
+        public Car(string brand, string color): base(brand, color)
+        {
+
+        }
+    }
+
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            //Vehicle v1 = new Vehicle("lexus", "black");
+            //Console.WriteLine(v1.getBrand());
+            //Console.WriteLine(v1.getColor());
+
+            Car c1 = new Car("lexus", "black");
+            Console.WriteLine(c1.getBrand());
+
+            Console.ReadLine();
+        }
+    }
+}

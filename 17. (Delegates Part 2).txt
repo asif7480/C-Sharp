@@ -1,0 +1,43 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session15
+{
+    public delegate void MyDelegate(int n1, int n2);
+    internal class Program
+    {
+        public static void add(int n1, int n2)
+        {
+            Console.WriteLine($"Addition of {n1} and {n2} = {n1 + n2}");
+        }
+
+        public static void subtract(int n1, int n2)
+        {
+            Console.WriteLine($"Subtraction of {n1} and {n2} = {n1 - n2}");
+        }
+
+        public static void multiply(int n1, int n2)
+        {
+            Console.WriteLine($"Multiplication of {n1} and {n2} = {n1 * n2}");
+        }
+
+        static void Main(string[] args)
+        {
+            MyDelegate delObj = new MyDelegate(add);
+
+            // multi cast delegate
+            delObj += subtract;
+            delObj += multiply;
+
+
+            delObj -= subtract;
+
+            delObj(2, 5);
+
+            Console.ReadLine();
+        }
+    }
+}

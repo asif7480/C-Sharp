@@ -1,0 +1,48 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session9
+{
+    // Polymorphism
+    // Types of polymorphism
+    // 1. Compile Time(Static Polymorphism) -------> Method Overloading
+    // 2. Runtime (Dynamic Polymorphism) ----------> Method OverRiding
+    internal class Program
+    {
+        class Animal
+        {
+            public virtual void makeSound()
+            {
+                Console.WriteLine("Animal makes sound");
+            }
+        }
+
+        class Cat : Animal
+        {
+            public override void makeSound()
+            {
+                Console.WriteLine("Cat makes sound");
+            }
+        }
+
+        class Dog : Animal
+        {
+            public override void makeSound()
+            {
+                Console.WriteLine("Dog makes sound");
+            }
+        }
+        static void Main(string[] args)
+        {
+            //Cat c1 = new Cat();
+            //c1.makeSound();
+
+            Animal c1 = new Cat();
+            c1.makeSound();
+            Console.ReadLine();
+        }
+    }
+}

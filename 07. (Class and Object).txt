@@ -1,0 +1,39 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session6Part2
+{
+    class Car
+    {
+        public string carBrand = "Lexus";
+        public string color = "black";
+
+        public string brake()
+        {
+            return "Brake is used.";
+        }
+        public string horn()
+        {
+            return "Horn is used.";
+        }
+    }
+ 
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Car c1 = new Car();
+
+            Console.WriteLine(c1.carBrand);
+            Console.WriteLine(c1.color);
+
+            Console.WriteLine(c1.brake());
+            Console.WriteLine(c1.horn());
+
+            Console.ReadLine();
+        }
+    }
+}

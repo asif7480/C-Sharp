@@ -1,0 +1,47 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session10
+{
+    
+
+    internal class Program
+    {
+        interface IHorn
+        {
+            void horn();
+        }
+
+        interface IBrake
+        {
+            void brake();
+        }
+        interface IElectric
+        {
+            void isElectric();
+        }
+        class Car : IHorn, IBrake
+        {
+            public void horn()
+            {
+                Console.WriteLine("Car Performs horn.");
+            }
+
+            public void brake()
+            {
+                Console.WriteLine("Car performs brake.");
+            }
+        }
+        static void Main(string[] args)
+        {
+            Car car1 = new Car();
+            car1.horn();
+            car1.brake();
+
+            Console.ReadLine();
+        }
+    }
+}

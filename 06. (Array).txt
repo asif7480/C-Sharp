@@ -1,0 +1,101 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session6
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+
+            // recape 1
+
+            //int value = 5;
+
+            //int[] values = new int[5] { 2,4,6,8,8 };
+
+            //for (int i = 0; i < values.Length; i++)
+            //{
+            //    Console.WriteLine(values[i]);
+            //}
+
+            // ex 1
+
+            int[,] rectArr = new int[2, 2] { 
+                { 1,2 }, {3,4 } 
+            };
+
+            //rectArr[0,0] = 2;
+            //rectArr[0,1] = 3;
+            //rectArr[1,0] = 4;
+            //rectArr[1,1] = 5;
+
+            //Console.WriteLine(rectArr[0,0]);
+            //Console.WriteLine(rectArr[0,1]);
+            //Console.WriteLine(rectArr[1,0]);
+            //Console.WriteLine(rectArr[1,1]);
+
+
+            //for (int i = 0; i < rectArr.GetLength(0); i++)
+            //{
+            //    for (int j = 0; j < rectArr.GetLength(1); j++)
+            //    {
+            //        Console.WriteLine(rectArr[i, j]);
+            //    }
+            //}
+
+            // task1
+            //int[ , ] values = new int[2,2];
+            //int sum = 0;
+            //for (int i=0; i<values.GetLength(0); i++)
+            //{
+            //    for (int j = 0; j < values.GetLength(1); j++)
+            //    {
+            //        Console.WriteLine($"Enter values {i} {j}");
+            //        values[i, j] = Convert.ToInt32(Console.ReadLine());
+
+            //        sum += values[i, j];
+            //    }
+            //}
+
+            //Console.WriteLine(sum);
+
+
+
+            // ex 2
+            //foreach (var i in rectArr)
+            //{
+            //    Console.WriteLine(i);
+            //}
+
+            // jagged array
+
+            int[][] jaggedArr = new int[][] {
+                new int[]{ 2,4,6 },
+                new int[]{ 1,4 },
+            };
+
+            Console.WriteLine(jaggedArr[0][0]);
+            Console.WriteLine(jaggedArr[0][1]);
+            Console.WriteLine(jaggedArr[0][2]);
+            Console.WriteLine(jaggedArr[1][0]);
+            Console.WriteLine(jaggedArr[1][1]);
+
+            for (int i=0; i<jaggedArr.Length; i++)
+            {
+                for (int j=0; j<jaggedArr.Length; j++)
+                {
+                    Console.WriteLine(jaggedArr[i][j]);
+                }
+            }
+
+
+
+
+            Console.ReadLine();
+        }
+    }
+}

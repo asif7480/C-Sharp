@@ -1,0 +1,31 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session6
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int add(int n1, int n2)
+            {
+                return n1 + n2;
+            }
+
+            void welcome(string name)
+            {
+                Console.WriteLine($"Welcome {name}");
+            }
+
+            Console.WriteLine(add(2,4));
+            welcome("abc");
+            welcome("xyz");
+            
+
+            Console.ReadLine();
+        }
+    }
+}

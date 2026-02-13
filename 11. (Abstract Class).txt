@@ -1,0 +1,46 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session10
+{
+    // abstract class
+    abstract class Animal
+    {
+        protected string animalName = "myAnimal";
+        public Animal()
+        {
+            Console.WriteLine("Constructor called");
+        }
+
+        public string getName()
+        {
+            return this.animalName;
+        }
+        // abstract method
+        abstract public void makeSound();
+    }
+
+
+    class Cat : Animal
+    {
+        public override void makeSound() 
+        {
+            Console.WriteLine("Cat makes sound.");
+        }
+    }
+
+
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Cat cat1 = new Cat();
+            Console.WriteLine(cat1.getName());
+            cat1.makeSound();
+            Console.ReadLine();
+        }
+    }
+}

@@ -1,0 +1,57 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session2
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            //Console.WriteLine("hello1");
+            //Console.WriteLine("hello2");
+            //Console.WriteLine("hello3");
+
+            //Console.Write("hello1");
+            //Console.Write("hello2");
+            //Console.Write("hello3");
+
+            //int num1 = 25;
+            //double decimalVal = 25.56;
+            //string username = "Asif Ahmed Khan";
+            //char grade = 'A';
+            //bool canCode = false;
+
+            //Console.WriteLine(num1);
+            //Console.WriteLine(decimalVal);
+            //Console.WriteLine(username);
+            //Console.WriteLine(grade);
+            //Console.WriteLine(canCode);
+
+            //// concatenation
+            //Console.WriteLine("Username is: " + username + ". Grade is: " + grade + ". He can code? " + canCode);
+
+            //// string interpolation
+            //Console.WriteLine($"Username is: {username}. Grade is: {grade}. He can code? {canCode}");
+
+            // taking user input
+
+            Console.Write("Enter username: ");
+            string username = Console.ReadLine();
+
+            Console.Write("Enter 4 digits pin");
+            int pin = Convert.ToInt32(Console.ReadLine());
+            //int pin = int.Parse(Console.ReadLine());
+
+            Console.WriteLine(username);
+            Console.WriteLine(pin);
+
+
+
+
+            Console.ReadLine();
+        }
+    }
+}

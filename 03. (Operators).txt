@@ -1,0 +1,75 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace session3
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            // operators
+
+            // unary operators
+            int num = 5;
+
+            //// INCREMENT
+            //Console.WriteLine(num);
+            //Console.WriteLine(++num);
+            //Console.WriteLine(num++);
+            //Console.WriteLine(num);
+
+            // DECREMENT
+            //Console.WriteLine(num);
+            //Console.WriteLine(--num);
+            //Console.WriteLine(num--);
+            //Console.WriteLine(num);
+
+
+            // RELATIONAL OPERATORS
+            int v1 = 7;
+            double v2 = 9;
+
+            //Console.WriteLine(v1 == v2);
+            //Console.WriteLine(v1 < v2);
+            //Console.WriteLine(v1 <= v2);
+            //Console.WriteLine(v1 > v2);
+            //Console.WriteLine(v1 >= v2);
+            //Console.WriteLine(v1 != v2);
+
+            // LOGICAL OPERATORS
+
+            //Console.WriteLine(v1 < v2 && v2 == v1);
+            //Console.WriteLine(v1 < v2 || v2 == v1);
+            //Console.WriteLine(!(v1 == v2));
+
+            // Without Precedence
+            //Console.WriteLine(5+5*3);
+
+            // Precedence
+            //Console.WriteLine( (5+5)*3 );
+
+            //v2 = v2 + 15;
+            //v2 += 15;
+            //v2 -= 15;
+            //v2 *= 15;
+            //v2 /= 15;
+
+            //Console.WriteLine(v2);
+
+
+            //Console.WriteLine( (5 < 2) ? "True" : "False");
+
+            // explicit declaration
+            //int value = "Asif";
+
+            // implicit declaration
+            var value = "Asif";
+            Console.WriteLine(value);
+
+            Console.ReadLine();
+        }
+    }
+}
